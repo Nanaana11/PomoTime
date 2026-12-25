@@ -13,10 +13,10 @@ Matkul  : Pemrograman Mobile
 
 ## Unduh APK
 
-Silakan unduh file installer Android versi rilis terbaru melalui halaman [GitHub Releases](https://github.com/USERNAME/pomotime/releases) atau langsung klik tautan berikut:
+Silakan unduh file installer Android versi rilis terbaru melalui halaman [GitHub Releases](https://github.com/Nanaana11/PomoTime/releases) atau langsung klik tautan berikut:
 
-- [Download APK v1.0.0 (HP Android)](https://github.com/USERNAME/pomotime/releases/download/v1.0.0/app-arm64-v8a-release.apk)
-- [Download APK v1.0.0 (Emulator)](https://github.com/USERNAME/pomotime/releases/download/v1.0.0/app-x86_64-release.apk)
+- [Download APK PomoTime v1.0.0 (Ringan)](https://github.com/Nanaana11/PomoTime/releases/download/v1.0.0/app-arm64-v8a-release.apk)
+- [Download APK PomoTime v1.0.0](https://github.com/Nanaana11/PomoTime/releases/download/v1.0.0/app-release.apk)
 
 ## Fitur
 
@@ -94,8 +94,8 @@ test/
 
 ## Screenshots Aplikasi
 
-| Home | Timer | Riwayat | Statistik |
-|:---:|:---:|:---:|:---:|
+|                     Home                      |                     Timer                      |                     Riwayat                      |                   Statistik                    |
+| :-------------------------------------------: | :--------------------------------------------: | :----------------------------------------------: | :--------------------------------------------: |
 | <img src="screenshots/home.jpeg" width="220"> | <img src="screenshots/timer.jpeg" width="220"> | <img src="screenshots/riwayat.jpeg" width="220"> | <img src="screenshots/stats.jpeg" width="220"> |
 
 ## Getting Started
